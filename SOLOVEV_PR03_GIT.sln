@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36422.26
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SOLOVEV_PR03_GIT", "SOLOVEV_PR03_GIT\SOLOVEV_PR03_GIT.csproj", "{E8C4CFCF-E607-415C-83E9-EC3D3A699857}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E8C4CFCF-E607-415C-83E9-EC3D3A699857}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8C4CFCF-E607-415C-83E9-EC3D3A699857}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8C4CFCF-E607-415C-83E9-EC3D3A699857}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8C4CFCF-E607-415C-83E9-EC3D3A699857}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CA7B3DE6-287E-4880-B831-3427D2F1C17D}
+	EndGlobalSection
+EndGlobal
