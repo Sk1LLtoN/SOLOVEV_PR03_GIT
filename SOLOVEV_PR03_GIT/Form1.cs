@@ -16,5 +16,11 @@ namespace SOLOVEV_PR03_GIT
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            string currentDateTime = DateTime.Now.ToString("dd.MM.yyyy HH:mm:ss");
+            MessageBox.Show($"Текущая дата и время: {currentDateTime}", "Дата и время");
+        }
     }
 }
